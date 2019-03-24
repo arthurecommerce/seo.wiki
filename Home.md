@@ -1,3 +1,3 @@
 Welcome to the seo wiki!
 
-[Arthur eCommerce](https://arthur-ecommerce.com)
+<a href="https://arthur-ecommerce.com" rel="dofollow"> ecom </a>
